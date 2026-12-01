@@ -9,6 +9,7 @@
 - ⚡ Fun fact: I love turning complex ideas into elegant, functional, and meaningful digital experiences.
 
 
+
 ## 🌐 Socials:
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/waliullahchowdhury) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/waliullah.chowdhury.248074) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/waliullahchowdhury) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/waliullahchowdhury01) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/waliullahchowdhury) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@waliullahchowdhury2087) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:waliullahchowdhury3@gmail.com) 
 
@@ -18,8 +19,3 @@
 ![](https://github-readme-stats.shion.dev/api?username=Waliullah-Chowdhury&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Waliullah-Chowdhury&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Waliullah-Chowdhury&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=Waliullah-Chowdhury&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
